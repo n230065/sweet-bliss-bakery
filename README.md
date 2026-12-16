@@ -48,4 +48,4 @@ Create a public repository named `SweetBlissBakery`, upload these files, then op
 Your supplied logo is saved at `images/sweet-bliss-logo.jpg` and displayed in the website navigation bar and footer.
 
 \n## Shopping cart update
-The cart button opens a cart panel. Products can be added repeatedly; quantities are grouped by product. Use + / − to change quantities, Remove to delete one product, and Clear Cart to empty the cart. The total updates automatically. This remains a front-end demo cart and does not process payments or save orders.-->
+The cart button opens a cart panel. Products can be added repeatedly; quantities are grouped by product. Use + / − to change quantities, Remove to delete one product, and Clear Cart to empty the cart. The total updates automatically. This remains a front-end demo cart and does not process payments or save orders.
